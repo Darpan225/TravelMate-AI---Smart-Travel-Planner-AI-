@@ -1,0 +1,71 @@
+{
+  "destination": "Manali",
+  "dates": "2026-01-05 to 2026-01-08",
+  "itinerary": [
+    {
+      "date": "2026-01-05",
+      "weather": "Partly cloudy",
+      "morning": "Visit Nature trail",
+      "afternoon": "Explore Old town street",
+      "evening": "Dinner at Cafe Aroma",
+      "highlight": "Nature trail",
+      "restaurants": [
+        "Cafe Aroma",
+        "Local Spice",
+        "Food Town"
+      ]
+    },
+    {
+      "date": "2026-01-06",
+      "weather": "Sunny",
+      "morning": "Visit Sunrise spot",
+      "afternoon": "Explore ATV ride",
+      "evening": "Dinner at Cafe Aroma",
+      "highlight": "Sunrise spot",
+      "restaurants": [
+        "Cafe Aroma",
+        "Local Spice",
+        "Food Town"
+      ]
+    },
+    {
+      "date": "2026-01-07",
+      "weather": "Light rain",
+      "morning": "Visit ATV ride",
+      "afternoon": "Explore Hill viewpoint",
+      "evening": "Dinner at Cafe Aroma",
+      "highlight": "ATV ride",
+      "restaurants": [
+        "Cafe Aroma",
+        "Local Spice",
+        "Food Town"
+      ]
+    },
+    {
+      "date": "2026-01-08",
+      "weather": "Partly cloudy",
+      "morning": "Visit Photo point",
+      "afternoon": "Explore Trekking",
+      "evening": "Dinner at Cafe Aroma",
+      "highlight": "Photo point",
+      "restaurants": [
+        "Cafe Aroma",
+        "Local Spice",
+        "Food Town"
+      ]
+    }
+  ],
+  "packing_list": [
+    "Sunscreen",
+    "Shoes",
+    "Power bank",
+    "Umbrella",
+    "Raincoat"
+  ],
+  "weather_summary": "2026-01-05: Partly cloudy\n2026-01-06: Sunny\n2026-01-07: Light rain\n2026-01-08: Partly cloudy",
+  "budget": {
+    "accommodation": "3-star stay",
+    "daily_budget": 50,
+    "transport": "Taxi/Scooter"
+  }
+}
